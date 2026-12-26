@@ -32,7 +32,7 @@ python -m pip install -r experiments/mnist/requirements.txt
 python scripts/run_mnist.py evaluate --pretrained
 ```
 
-Expect 96.98% test accuracy and cross-entropy near 2.250712 for test image 2488. See the [MNIST guide](experiments/mnist/README.md) for full training, convergence checks, leave-one-out comparisons, removal experiments and the separate TensorFlow experiment for Figure 4.
+See the [MNIST guide](experiments/mnist/README.md) for full training, convergence checks, leave-one-out comparisons, removal experiments and the separate TensorFlow experiment for Figure 4.
 
 ## Reproduction guide
 
