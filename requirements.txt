@@ -1,0 +1,11 @@
+numpy==1.26.4
+scipy==1.13.1
+matplotlib==3.8.4
+cvxpy==1.6.0
+osqp==0.6.7.post3
+scikit-learn==1.4.2
+jupyterlab>=4,<5
+nbclient>=0.9
+nbformat>=5
+ipykernel>=6
+ipython>=8.18,<9

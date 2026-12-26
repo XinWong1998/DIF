@@ -1,0 +1,4 @@
+model,data_mae,physics_mae,relative_l2_percent,training_time_seconds
+Original,4.156,0.471,21.65,327.06
+Retrained,2.495,0.0112,14.24,331.50
+Unlearned,2.832,0.0037,16.68,91.77
