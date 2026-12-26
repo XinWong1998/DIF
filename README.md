@@ -3,6 +3,7 @@
 **Constraint-Aware Influence Estimation in Deep Constrained Learning**
 
 Xin Wang, R. Tyrrell Rockafellar, and Xuegang (Jeff) Ban
+
 https://arxiv.org/pdf/2607.23388
 
 DIF estimates how a constrained model changes when training examples are removed. The examples below compare the estimate with leave-one-out retraining.
